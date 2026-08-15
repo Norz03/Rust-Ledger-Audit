@@ -1,0 +1,3 @@
+Processing /app/inbox/ledger.csv...
+REJECTED: Invalid Modus Tollens (Denying the Antecedent)
+REJECTED: Invalid Disjunctive Syllogism (Affirming a Disjunct)

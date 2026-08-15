@@ -1,0 +1,6 @@
+level: "INFO"
+format: "text"
+timestamp: true
+modules:
+  - "proof_ledger::parser"
+  - "proof_ledger::auditor"

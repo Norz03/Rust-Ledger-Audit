@@ -1,0 +1,3 @@
+Rule,Premise1,Premise2,Conclusion
+ModusTollens,A->B,~A,~B
+DisjunctiveSyllogism,A|B,A,B

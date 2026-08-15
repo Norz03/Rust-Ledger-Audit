@@ -1,0 +1,6 @@
+{
+  "inbox_dir": "/app/inbox",
+  "processed_dir": "/app/archive",
+  "worker_interval_ms": 5000,
+  "max_retries": 3
+}
